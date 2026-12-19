@@ -17,6 +17,7 @@ colors:
   light-text: "#141414"
   light-muted: "#5C5B56"
   light-border: "#DCDAD2"
+  light-primary: "#C03A00"
 typography:
   font-sans: "Instrument Sans, Helvetica Neue, Helvetica, Arial, sans-serif"
   font-mono: "IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
@@ -127,7 +128,7 @@ ink; light mode inverts to a warm paper tone with a deeper orange for contrast.
   (currently unused for large cards by design).
 - **Border #26262D** — hairlines that separate sections and list rows.
 - **Light mode** — paper #F7F6F2, ink #141414, muted #5C5B56, border #DCDAD2, accent deepened to
-  #D93E00 for contrast.
+  #C03A00 for contrast.
 
 ## Typography
 
