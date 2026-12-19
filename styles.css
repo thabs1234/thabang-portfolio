@@ -184,6 +184,10 @@ ol {
   height: 17px;
 }
 
+.menu-toggle {
+  display: none;
+}
+
 :root[data-theme="dark"] .icon-sun {
   display: none;
 }
