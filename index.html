@@ -1,186 +1,302 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Thabang — AI Systems & Automation Engineer</title>
-<meta name="description" content="Thabang — AI Systems & Automation Engineer building local-first personal AI stacks, voice assistants, and intelligent agent workflows." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thabang Lehau — AI Systems &amp; Automation Engineer</title>
+  <meta name="description" content="Thabang Lehau builds local-first AI systems: voice assistants, quota-aware model gateways, and autonomous agent workflows that run on your own hardware.">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:title" content="Thabang Lehau — AI Systems &amp; Automation Engineer">
+  <meta property="og:description" content="Local-first AI systems. Voice, routing, and agent workflows that run on your own hardware.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<header class="nav">
-  <div class="nav-inner">
-    <a href="#top" class="brand">TH<span class="brand-dot">.</span></a>
-    <nav class="nav-links">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-    </nav>
-    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">◐</button>
-  </div>
-</header>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<main id="top">
-  <section class="hero">
-    <div class="hero-grid"></div>
-    <div class="hero-content">
-      <p class="eyebrow">// AI Systems &amp; Automation Engineer</p>
-      <h1>Thabang</h1>
-      <h2 class="hero-sub">I build <span class="accent">local-first AI stacks</span> — voice assistants, model-routing gateways, and autonomous agent workflows that run on your own machine.</h2>
-      <div class="hero-cta">
-        <a href="#projects" class="btn btn-primary">View Work</a>
-        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Live AI systems</span></div>
-        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Local / private</span></div>
-        <div class="stat"><span class="stat-num">24/7</span><span class="stat-label">Always-on agents</span></div>
-      </div>
-    </div>
-  </section>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top">Thabang<span class="brand-dot">.</span></a>
 
-  <section id="about" class="section">
-    <div class="section-head">
-      <span class="section-tag">01 — About</span>
-      <h3>Engineering the personal AI operating system.</h3>
-    </div>
-    <div class="about-body">
-      <p>I'm an AI Systems &amp; Automation Engineer focused on self-hosted, privacy-first intelligence. Rather than shipping prompts into the cloud, I assemble durable local stacks — an orchestration agent, a voice assistant, and a quota-aware model gateway — that interoperate as one cohesive system.</p>
-      <p>My work lives at the intersection of agentic automation, tool integration, and human-computer interface. I design systems that are operational: monitored, scriptable, and resilient, not demos.</p>
-    </div>
-  </section>
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
 
-  <section id="skills" class="section">
-    <div class="section-head">
-      <span class="section-tag">02 — Skills</span>
-      <h3>A full-stack toolkit for autonomous systems.</h3>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <h4>AI &amp; Agents</h4>
-        <ul>
-          <li>Agent orchestration &amp; tool use</li>
-          <li>LLM routing &amp; fallbacks</li>
-          <li>Prompt engineering &amp; system design</li>
-          <li>Retrieval-augmented workflows</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <h4>Automation &amp; Scripting</h4>
-        <ul>
-          <li>Python &amp; shell pipelines</li>
-          <li>Task scheduling &amp; cron agents</li>
-          <li>Webhooks &amp; event-driven triggers</li>
-          <li>Process supervision &amp; monitoring</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <h4>Integration &amp; Tooling</h4>
-        <ul>
-          <li>MCP server wiring</li>
-          <li>REST / API integration</li>
-          <li>Desktop &amp; browser automation</li>
-          <li>Git &amp; CI/CD</li>
-        </ul>
-      </div>
-      <div class="skill-card">
-        <h4>Interface &amp; Voice</h4>
-        <ul>
-          <li>Voice assistant design</li>
-          <li>WebSocket bridges &amp; dashboards</li>
-          <li>Frontend (HTML/CSS/JS)</li>
-          <li>Local LLM inference</li>
-        </ul>
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light theme">
+          <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/>
+          </svg>
+          <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Open menu">
+          <span></span>
+          <span></span>
+        </button>
       </div>
     </div>
-    <div class="bars">
-      <div class="bar"><span class="bar-label">Agent Orchestration</span><div class="bar-track"><div class="bar-fill" data-pct="95"></div></div></div>
-      <div class="bar"><span class="bar-label">Model Routing / Gateways</span><div class="bar-track"><div class="bar-fill" data-pct="90"></div></div></div>
-      <div class="bar"><span class="bar-label">Automation &amp; Scripting</span><div class="bar-track"><div class="bar-fill" data-pct="88"></div></div></div>
-      <div class="bar"><span class="bar-label">Voice / Interface</span><div class="bar-track"><div class="bar-fill" data-pct="82"></div></div></div>
-    </div>
-  </section>
+  </header>
 
-  <section id="projects" class="section">
-    <div class="section-head">
-      <span class="section-tag">03 — Projects</span>
-      <h3>Operational systems, running in production on my own hardware.</h3>
-    </div>
-    <div class="projects-grid">
-      <article class="project">
-        <div class="project-top"><span class="project-badge live">LIVE</span><h4>Hermes Agent</h4></div>
-        <p>The orchestration layer — an autonomous AI agent with tool use, computer control, scheduling, and a desktop interface. The brain of the stack.</p>
-        <div class="project-tags"><span>Agent</span><span>Tools</span><span>Desktop</span></div>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-badge live">LIVE</span><h4>Mark-L / "JARVIS"</h4></div>
-        <p>A local voice assistant that greets with "Welcome home, sir" and handles natural-language requests. Bridges to the rest of the stack via a live dashboard.</p>
-        <div class="project-tags"><span>Voice</span><span>WebSocket</span><span>Local</span></div>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-badge live">LIVE</span><h4>OmniRoute Gateway</h4></div>
-        <p>A quota-aware model-routing gateway on localhost that auto-falls-back (Claude → GLM → free tiers) so requests never hit a dead end.</p>
-        <div class="project-tags"><span>Routing</span><span>Fallback</span><span>localhost:20128</span></div>
-      </article>
-      <article class="project">
-        <div class="project-top"><span class="project-badge">BUILD</span><h4>Agent-Reach Bridge</h4></div>
-        <p>A Hermes ↔ Agent-Reach bridge giving the agent controlled internet access from an isolated venv, with separate LinkedIn-linked isolation.</p>
-        <div class="project-tags"><span>Bridge</span><span>Isolation</span><span>Python</span></div>
-      </article>
-    </div>
-  </section>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap">
+        <p class="meta-row">
+          <span class="status-dot" aria-hidden="true"></span>
+          Johannesburg, South Africa
+          <span class="meta-sep" aria-hidden="true">/</span>
+          Open to automation &amp; AI integration work
+        </p>
 
-  <section id="contact" class="section">
-    <div class="section-head">
-      <span class="section-tag">04 — Contact</span>
-      <h3>Let's build something that actually runs.</h3>
-    </div>
-    <div class="contact-body">
-      <p>Open to automation, AI-integration, and local-stack consulting. Reach out directly:</p>
-      <div class="contact-links">
-        <a class="contact-link" href="mailto:lehauthabang@gmail.com">✉️ lehauthabang@gmail.com</a>
-        <a class="contact-link" href="https://github.com/thabs1234" target="_blank" rel="noopener">⌨ GitHub · @thabs1234</a>
-        <a class="contact-link" href="https://wa.me/27745086001" target="_blank" rel="noopener">💬 WhatsApp · +27 74 508 6001</a>
+        <h1 class="hero-title">Thabang<span class="title-dot">.</span></h1>
+
+        <p class="hero-lede">
+          I build local-first AI systems — voice assistants, quota-aware model gateways, and agent
+          workflows that run on your own hardware instead of someone else's cloud.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">See the work</a>
+          <a class="btn btn-ghost" href="mailto:lehauthabang@gmail.com">Email me</a>
+        </div>
+
+        <dl class="hero-facts">
+          <div class="fact">
+            <dt>Focus</dt>
+            <dd>Agents · Voice · Routing</dd>
+          </div>
+          <div class="fact">
+            <dt>Stack</dt>
+            <dd>Python · Shell · Node</dd>
+          </div>
+          <div class="fact">
+            <dt>Status</dt>
+            <dd>Available for projects</dd>
+          </div>
+        </dl>
       </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-index">01 — About</p>
+          <h2>Engineering the personal AI operating system.</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I'm an AI Systems &amp; Automation Engineer focused on self-hosted, privacy-first
+              intelligence. Rather than shipping prompts into the cloud, I assemble durable local
+              stacks — an orchestration agent, a voice assistant, and a quota-aware model gateway —
+              that interoperate as one cohesive system.
+            </p>
+            <p>
+              My work sits at the intersection of agentic automation, tool integration, and
+              human-computer interface. I design systems that are operational: monitored,
+              scriptable, and resilient, not demos.
+            </p>
+          </div>
+
+          <aside class="about-aside">
+            <p class="label">How I work</p>
+            <ul class="plain-list">
+              <li>Local first — the model and the data stay on the machine.</li>
+              <li>Operational by design — monitored, schedulable, recoverable.</li>
+              <li>Composable — small services that talk to each other.</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-index">02 — Work</p>
+          <h2>Systems that run.</h2>
+        </header>
+
+        <ol class="work-list">
+          <li class="work-item">
+            <span class="work-index" aria-hidden="true">01</span>
+            <div class="work-body">
+              <h3>Hermes Agent <span class="badge badge-live">Live</span></h3>
+              <p>
+                The orchestration layer — an autonomous agent with tool use, computer control,
+                scheduling, and a desktop interface. The brain of the stack.
+              </p>
+            </div>
+            <ul class="tags">
+              <li>Agent</li>
+              <li>Tools</li>
+              <li>Desktop</li>
+            </ul>
+          </li>
+
+          <li class="work-item">
+            <span class="work-index" aria-hidden="true">02</span>
+            <div class="work-body">
+              <h3>Mark-L / “JARVIS” <span class="badge badge-live">Live</span></h3>
+              <p>
+                A local voice assistant that greets with “Welcome home, sir” and handles
+                natural-language requests. Bridges to the rest of the stack through a live dashboard.
+              </p>
+            </div>
+            <ul class="tags">
+              <li>Voice</li>
+              <li>WebSocket</li>
+              <li>Local</li>
+            </ul>
+          </li>
+
+          <li class="work-item">
+            <span class="work-index" aria-hidden="true">03</span>
+            <div class="work-body">
+              <h3>OmniRoute Gateway <span class="badge badge-live">Live</span></h3>
+              <p>
+                A quota-aware model-routing gateway on localhost that auto-falls-back
+                (Claude → GLM → free tiers) so requests never hit a dead end.
+              </p>
+            </div>
+            <ul class="tags">
+              <li>Routing</li>
+              <li>Fallback</li>
+              <li>localhost:20128</li>
+            </ul>
+          </li>
+
+          <li class="work-item">
+            <span class="work-index" aria-hidden="true">04</span>
+            <div class="work-body">
+              <h3>Agent-Reach Bridge <span class="badge">Build</span></h3>
+              <p>
+                A Hermes ↔ Agent-Reach bridge giving the agent controlled internet access from an
+                isolated virtualenv, with its own permission scope.
+              </p>
+            </div>
+            <ul class="tags">
+              <li>Bridge</li>
+              <li>Isolation</li>
+              <li>Python</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-index">03 — Skills</p>
+          <h2>A full-stack toolkit for autonomous systems.</h2>
+        </header>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3 class="label">AI &amp; Agents</h3>
+            <ul class="skill-list">
+              <li>Agent orchestration &amp; tool use</li>
+              <li>LLM routing &amp; fallbacks</li>
+              <li>Prompt engineering &amp; system design</li>
+              <li>Retrieval-augmented workflows</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="label">Automation &amp; Scripting</h3>
+            <ul class="skill-list">
+              <li>Python &amp; shell pipelines</li>
+              <li>Task scheduling &amp; cron agents</li>
+              <li>Webhooks &amp; event-driven triggers</li>
+              <li>Process supervision &amp; monitoring</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="label">Integration &amp; Tooling</h3>
+            <ul class="skill-list">
+              <li>MCP server wiring</li>
+              <li>REST / API integration</li>
+              <li>Desktop &amp; browser automation</li>
+              <li>Git &amp; CI/CD</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3 class="label">Interface &amp; Voice</h3>
+            <ul class="skill-list">
+              <li>Voice assistant design</li>
+              <li>WebSocket bridges &amp; dashboards</li>
+              <li>Frontend (HTML / CSS / JS)</li>
+              <li>Local LLM inference</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="toolchain">
+          <p class="label">Toolchain</p>
+          <p class="toolchain-line">Python · Bash · Node.js · n8n · Hermes · MCP · Ollama / GGUF · WebSockets · Git &amp; CI/CD</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="wrap">
+        <header class="section-head">
+          <p class="section-index">04 — Contact</p>
+          <h2>Let's build something that actually runs.</h2>
+        </header>
+
+        <div class="contact-grid">
+          <p class="contact-intro">
+            Open to automation, AI integration, and local-stack consulting. Reach out directly:
+          </p>
+
+          <ul class="contact-list">
+            <li>
+              <a href="mailto:lehauthabang@gmail.com">
+                <span class="contact-type">Email</span>
+                <span class="contact-value">lehauthabang@gmail.com</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/thabs1234" target="_blank" rel="noopener noreferrer">
+                <span class="contact-type">GitHub</span>
+                <span class="contact-value">@thabs1234</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="https://wa.me/27745086001" target="_blank" rel="noopener noreferrer">
+                <span class="contact-type">WhatsApp</span>
+                <span class="contact-value">+27 74 508 6001</span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Thabang Lehau</p>
+      <p class="footer-note">Built local. Deployed global.</p>
     </div>
-  </section>
-</main>
+  </footer>
 
-<footer class="footer">
-  <p>© <span id="year"></span> Thabang · Built local, deployed global.</p>
-  <p class="footer-sub">Self-hosted AI systems engineer.</p>
-</footer>
-
-<script src="script.js"></script>
-<!-- SiteCraft design stance — injected snippet (self-contained, no external deps) -->
-<section class="sc-design-stance" aria-label="Built with real design systems">
-  <div class="sc-ds-inner">
-    <p class="sc-ds-lead">Your site shouldn't look like every other AI build.</p>
-    <p class="sc-ds-body">We use real design systems — not beige backgrounds and the "AI font" — so local businesses get sites that actually convert. The tools we lean on for clean UI:</p>
-    <ul class="sc-ds-links">
-      <li><a href="https://getdesign.md/" target="_blank" rel="noopener">getdesign.md</a></li>
-      <li><a href="https://tasteskill.dev" target="_blank" rel="noopener">tasteskill.dev</a></li>
-      <li><a href="https://impeccable.style" target="_blank" rel="noopener">impeccable.style</a></li>
-      <li><a href="https://emilkowal.ski/skill" target="_blank" rel="noopener">emilkowal.ski/skill</a></li>
-      <li><a href="https://playwright.dev" target="_blank" rel="noopener">playwright.dev</a></li>
-    </ul>
-    <p class="sc-ds-tag">#SiteCraftSA</p>
-  </div>
-  <style>
-    .sc-design-stance{margin:2.5rem 0;padding:1.75rem 1.5rem;background:#0f1115;color:#e8e8ea;border-radius:14px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.55}
-    .sc-ds-inner{max-width:680px;margin:0 auto}
-    .sc-ds-lead{font-size:1.15rem;font-weight:600;margin:0 0 .5rem}
-    .sc-ds-body{margin:0 0 1rem;color:#b9b9c0}
-    .sc-ds-links{list-style:none;display:flex;flex-wrap:wrap;gap:.5rem .9rem;padding:0;margin:0 0 1rem}
-    .sc-ds-links a{color:#7cc4ff;text-decoration:none;border-bottom:1px solid #2a3a4a;padding-bottom:1px}
-    .sc-ds-links a:hover{color:#a9d8ff}
-    .sc-ds-tag{margin:0;font-size:.8rem;letter-spacing:.04em;color:#6f6f78;text-transform:uppercase}
-  </style>
-</section>
-<!-- /SiteCraft design stance -->
+  <script src="script.js" defer></script>
 </body>
 </html>
