@@ -5,6 +5,7 @@ description: A monochrome, editorial portfolio for a local-first AI systems engi
 colors:
   primary: "#FF5A1F"
   primary-hover: "#F4F3EE"
+  bg: "#0B0B0D"
   surface: "#141419"
   surface-raised: "#101014"
   border: "#26262D"
