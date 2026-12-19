@@ -163,6 +163,8 @@ corners on everything else. Nothing rounded by default.
   strong border and muted text.
 - **Work row** — top border, 32px vertical padding, 56px index column. Hover shifts the index
   and badge to full-contrast text; no background slide or lift.
+- **Work link** — mono uppercase label with a 1px strong underline, accent on hover, arrow
+  nudges up-right. Only present where a real destination exists.
 - **Skill group** — top rule, mono label, list with hairline dividers between items. No cards.
 - **Contact row** — 120px type column, value, and right-aligned arrow. Hover nudges the row
   left 12px and the arrow up-right in orange.
